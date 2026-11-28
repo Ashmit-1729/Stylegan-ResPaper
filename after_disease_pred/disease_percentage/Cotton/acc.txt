@@ -1,0 +1,3 @@
+Bacterial Blight: 69.65%
+Curl Virus: 96.67%
+Fussarium Wilt : 77.50%

@@ -1,0 +1,5 @@
+Heliopeltis: 90.18%
+Red Rust : 96.64%
+Red Spider: 97.11%
+Sunlight : 95.62%
+Thirps: 96.93%
